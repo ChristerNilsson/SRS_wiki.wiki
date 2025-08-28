@@ -1,3 +1,4 @@
+### Rating
 * [Farsta SK](https://member.schack.se/ShowClubRatingServlet?clubid=38453)
 * [Hässelby SK](https://member.schack.se/ShowClubRatingServlet?clubid=38454)
 * [Järfälla SS](https://member.schack.se/ShowClubRatingServlet?clubid=38455)
