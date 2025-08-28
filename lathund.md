@@ -86,5 +86,6 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 * Använd # rubriker för att strukturera texten.
 * Ha tom rad mellan stycken.
+* Bilder är enklast att lägga in mha drag-and-drop. Går även att lägga in en url.
 * Håll det enkelt – man behöver inte kunna alla finesser.
 
