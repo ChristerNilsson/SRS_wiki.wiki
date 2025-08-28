@@ -1,3 +1,3 @@
 Welcome to the SRS_wiki wiki!
 
-Hello!
+Hello 2!
