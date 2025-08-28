@@ -1,3 +1,5 @@
+### Rio
+
 Spel på Rioträffen (Sandhamnsgatan 4) på måndagar.  
 [Hitta till Rio.](https://www.seniorschackstockholm.se/bilder/Riotraffen.JPG)  
 Rioträffen håller öppet för Seniorschack Stockholms medlemmar alla vardagar i veckan **Måndagar - Fredagar kl. 9:00 - 15:15**
