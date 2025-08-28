@@ -72,9 +72,9 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ### Citat
 ```
-> Detta är ett citat.
+> Schack handlar inte om liv eller död - schack är betydligt viktigare än så.
 ```
-> Detta är ett citat.
+> Schack handlar inte om liv eller död - schack är betydligt viktigare än så.
 
 ### Kod eller schackdrag
 ```
