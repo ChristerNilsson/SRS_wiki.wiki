@@ -2,7 +2,8 @@
 [Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)  
 [Program](https://www.seniorschackstockholm.se/htmfiler/program_HT25.htm)  
 2025 HT  
-2025 VT [M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2) [1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2) [2](https://member.schack.se/ShowTournamentServlet?id=15531&listingtype=2) [3](https://member.schack.se/ShowTournamentServlet?id=15532&listingtype=2) [KM](https://s1.chess-results.com/tnrWZ.aspx?lan=6&art=4&SNode=S0&tno=1091485)  
+2025 VT [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2) 
+Klass [1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2) [Klass 2](https://member.schack.se/ShowTournamentServlet?id=15531&listingtype=2) [Klass 3](https://member.schack.se/ShowTournamentServlet?id=15532&listingtype=2) [KM](https://s1.chess-results.com/tnrWZ.aspx?lan=6&art=4&SNode=S0&tno=1091485)  
 [[Klubben]]  
 [[Rating]]  
 [Matrikel](https://www.seniorschackstockholm.se/losen/matrikel_version.htm)  
