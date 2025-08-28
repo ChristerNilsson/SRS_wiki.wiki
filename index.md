@@ -1,2 +1,2 @@
-# Seniorschack Stockholm
+# Seniorschack Stockholm index
 
