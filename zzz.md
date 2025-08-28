@@ -1,1 +1,0 @@
-# Seniorschack Stockholm Home
