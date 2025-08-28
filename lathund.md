@@ -66,9 +66,9 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ### Bilder
 ```
-![Beskrivning](stamma.png)
+<img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 ```
-![Beskrivning](stamma.png)
+<img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 
 ### Citat
 ```
