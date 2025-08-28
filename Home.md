@@ -1,3 +1,3 @@
-Welcome to the SRS_wiki wiki!
+# Välkommen till SRS Wiki
 
-Hello 2!
+Detta är klubbens levande dokumentation.
