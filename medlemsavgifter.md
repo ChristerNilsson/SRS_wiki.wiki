@@ -1,4 +1,4 @@
-### Medlemsavgifter för 2025
+### Medlemsavgifter
 
 Årsmötet tisdagen den 4 mars beslutade att årsavgiften för 2025 skall vara 440 kr,  
 plus förbundsavgifter till Stockholms Schackförbund och Sveriges Schackförbund,  
