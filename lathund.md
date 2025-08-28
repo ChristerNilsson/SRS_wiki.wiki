@@ -1,6 +1,6 @@
 # Lathund
 
-1. Gå in på https://github.com/ChristerNilsson/SRS_wiki
+1. Gå in på [redigeringssidan](https://github.com/ChristerNilsson/SRS_wiki)
 2. Klicka på `Wiki`
 3. Klicka på sidan du vill ändra eller `New Page`
 4. Klicka på `Edit`
@@ -8,7 +8,7 @@
 6. Klicka på `Preview` därefter `Write`.
 7. Klicka på `Save` när du är nöjd med sidan
 8. Klicka på `Actions` för att se när sidan publicerats. Alla gula lampor ska bli gröna. Det tar någon minut
-9. Se resultatet med https://christernilsson.github.io/SRS_wiki/
+9. Se [publik sida](https://christernilsson.github.io/SRS_wiki/)
 
 ## Lathund för Markdown
 
