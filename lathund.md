@@ -6,8 +6,8 @@
 4. Klicka på `Edit`
 5. Redigera
 6. Klicka på `Preview` därefter `Write`.
-7. Klicka på `Save` när du är nöjd med sidan.
-8. Klicka på `Actions` för att se när sidan publicerats. Alla gula lampor ska bli gröna. Det tar någon minut.
+7. Klicka på `Save` när du är nöjd med sidan
+8. Klicka på `Actions` för att se när sidan publicerats. Alla gula lampor ska bli gröna. Det tar någon minut
 9. Se resultatet med https://christernilsson.github.io/SRS_wiki/
 
 ## Lathund för Markdown
