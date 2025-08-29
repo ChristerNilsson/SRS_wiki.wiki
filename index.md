@@ -14,8 +14,7 @@
 [D](https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf)
 [E](https://christernilsson.github.io/SRS_wiki/filer/2025/inbjudan.pdf)
 [F](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gostas_minnesturnering_2025.pdf)
-[G](https://www.dropbox.com/scl/fi/gnftnz7l3e4sxl8wd6ed5/inbjudan.pdf?rlkey=4rdmdb0532douxb2qescogckt&st=v248mink&dl=0&raw=1)
-[H](https://www.dropbox.com/scl/fi/gnftnz7l3e4sxl8wd6ed5/inbjudan.pdf?raw=1)
+[G](https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/docs/2025/inbjudan.pdf)
 
  
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
