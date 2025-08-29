@@ -15,8 +15,8 @@
 [E](https://christernilsson.github.io/SRS_wiki/filer/2025/inbjudan.pdf)
 [F](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gostas_minnesturnering_2025.pdf)
 [G](https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/2025/inbjudan.pdf)
-[H](https://christernilsson.github.io/SRS_wiki/docs/2025/inbjudan.pdf)
-[I](https://christernilsson.github.io/SRS_wiki/docs/inbjudan.pdf)
+[H](https://christernilsson.github.io/SRS_wiki/2025/inbjudan.pdf)
+[I](https://christernilsson.github.io/SRS_wiki/inbjudan.pdf)
 
 
  
