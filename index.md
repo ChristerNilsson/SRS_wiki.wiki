@@ -13,11 +13,11 @@
 • [KM](https://s1.chess-results.com/tnrWZ.aspx?lan=6&art=4&SNode=S0&tno=1091485)  
 
 ## Nyheter
+* [2025-09-03 Inbjudan till Seniorserien för hösten 2025](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf)
+* [2025-09-11 Seniorschack Stockholm och Stockholms Schackförbund inbjuder till 2025 års Stockholmsmästerskap Veteran 60+](https://www.seniorschackstockholm.se/htmfiler/SrS_Inbjudan_SthMVet60+_HT25.pdf)
 * [2025-11-23 Söndag arrangerar Kristallens SK sin traditionella veterantävling, Göstas Minne. Inbjudan](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gostas_minnesturnering_2025.pdf)
 
-* [2025-09-11 Seniorschack Stockholm och Stockholms Schackförbund inbjuder till 2025 års Stockholmsmästerskap Veteran 60+](https://www.seniorschackstockholm.se/htmfiler/SrS_Inbjudan_SthMVet60+_HT25.pdf)
 
-* [2025-09-03 Inbjudan till Seniorserien för hösten 2025](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf)
 
 
 
