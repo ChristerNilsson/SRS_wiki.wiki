@@ -7,11 +7,11 @@
 • [Matrikel](https://www.seniorschackstockholm.se/losen/matrikel_version.htm)
 • [Foton](https://storage.googleapis.com/bildbank2/index.html?query=SeniorSchack)
 
-2025 HT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=16853)
-• [Klass 1](https://member.schack.se/ShowTournamentServlet?id=16854)
-• [Klass 2](https://member.schack.se/ShowTournamentServlet?id=16855)
-• [Klass 3](https://member.schack.se/ShowTournamentServlet?id=16856)
-• [Klass 4](https://member.schack.se/ShowTournamentServlet?id=16857)
+2025 HT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=16853&listingtype=2)
+• [Klass 1](https://member.schack.se/ShowTournamentServlet?id=16854&listingtype=2)
+• [Klass 2](https://member.schack.se/ShowTournamentServlet?id=16855&listingtype=2)
+• [Klass 3](https://member.schack.se/ShowTournamentServlet?id=16856&listingtype=2)
+• [Klass 4](https://member.schack.se/ShowTournamentServlet?id=16857&listingtype=2)
  
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2)
