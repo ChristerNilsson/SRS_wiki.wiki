@@ -1,4 +1,5 @@
-# Home 
+# Seniorschack Stockholm
+
 [Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)
 • [Program](https://www.seniorschackstockholm.se/htmfiler/program_HT25.htm)
 • [[Klubben]]
