@@ -7,9 +7,9 @@
 
 2025 HT 
 [Inbjudan_seniorserien_hösten_2025.pdf](https://github.com/user-attachments/files/22042833/Inbjudan_seniorserien_hosten_2025.pdf)
-https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/filer/2025/inbjudan.pdf
+[A](https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/filer/2025/inbjudan.pdf)
 
-https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/inbjudan.pdf
+[B](https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/inbjudan.pdf)
 
 
 https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf
