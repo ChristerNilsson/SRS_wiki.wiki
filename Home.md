@@ -1,1 +1,2 @@
-Welcome to the SRS_wiki wiki!
+Denna sida används ej.
+Dock är den obligatorisk.
