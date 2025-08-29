@@ -6,7 +6,6 @@
 • [Foton](https://storage.googleapis.com/bildbank2/index.html?query=SeniorSchack)
 
 2025 HT  
-
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2)
 • [Klass 2](https://member.schack.se/ShowTournamentServlet?id=15531&listingtype=2)
