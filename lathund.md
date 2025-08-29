@@ -19,7 +19,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Rubriker
+### Rubrik
 
 ```
 # Stor rubrik
@@ -45,7 +45,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Listor
+### Lista
 ```
 - Första punkten
 - Andra punkten
@@ -69,7 +69,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Länkar till interna sidor
+### Länk till intern sida
 ```
 [[Rio]]
 ```
@@ -77,7 +77,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Länkar till externa sidor
+### Länk till extern sida
 ```
 [Lichess](https://lichess.org)
 ```
@@ -85,7 +85,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Bilder (Drag and Drop)
+### Bild (Drag and Drop)
 ```
 <img width="150" height="262" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 ```
@@ -93,7 +93,7 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ---
 
-### Bilder (url)
+### Bild (url)
 ```
 ![Stamma](https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891)
 ```
