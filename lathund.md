@@ -59,7 +59,13 @@ Markdown 채r ett l채tt s채tt att skriva text som blir snygg p책 webben. Man anv�
 2. Sedan
 3. Till sist
 
-### L채nkar
+### L채nkar till interna sidor
+```
+[[]]
+```
+[[]]
+
+### L채nkar till externa sidor
 ```
 [Lichess](https://lichess.org)
 ```
