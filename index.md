@@ -22,7 +22,7 @@
 ## Nyheter
 
 * [2025-09-03 Inbjudan Seniorserien hösten 2025](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf)
-* [2025-09-11 Seniorschack Stockholm och Stockholms Schackförbund inbjuder till 2025 års Stockholmsmästerskap Veteran 60+](https://www.seniorschackstockholm.se/htmfiler/SrS_Inbjudan_SthMVet60+_HT25.pdf)
+* [2025-09-11 Stockholmsmästerskap Veteran 60+](https://www.seniorschackstockholm.se/htmfiler/SrS_Inbjudan_SthMVet60+_HT25.pdf)
 * [2025-10-16 Inbjudan Kristallens Öppna höstblixt](https://www.stockholmsschack.se/wp-content/uploads/2025/08/Inbjudan_Kristallens_Oppna_hostblixt_2025.pdf)
 
 [[Andra nyheter]]
