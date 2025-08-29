@@ -72,7 +72,8 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 <img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 
 ### PDF
-<a href="https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gunnar_Bergs_Minnesturnering_2024.pdf">Inbjudan</a>
+<a href="https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gunnar_Bergs_Minnesturnering_2024.pdf">A</a>
+[B](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gunnar_Bergs_Minnesturnering_2024.pdf)
 
 ### Citat
 ```
