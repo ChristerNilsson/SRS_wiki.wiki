@@ -17,6 +17,8 @@ För dig som vill skriva enkelt på klubbens wiki
 
 Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man använder några enkla tecken för rubriker, listor, länkar osv.
 
+---
+
 ### Rubriker
 
 ```
@@ -29,6 +31,8 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 ## Mellanrubrik
 ### Liten rubrik
 
+---
+
 ### Fet och kursiv stil
 ```
 *kursiv text*  
@@ -38,6 +42,8 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 *kursiv text*  
 **fet text**  
 ***fet och kursiv text***  
+
+---
 
 ### Listor
 ```
@@ -49,6 +55,8 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 - Andra punkten
 - Tredje punkten
 
+---
+
 ### Numrerad lista
 ```
 1. Först
@@ -59,11 +67,15 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 2. Sedan
 3. Till sist
 
+---
+
 ### Länkar till interna sidor
 ```
 [[Rio]]
 ```
 [[Rio]]
+
+---
 
 ### Länkar till externa sidor
 ```
@@ -71,11 +83,15 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 ```
 [Lichess](https://lichess.org)
 
+---
+
 ### Bilder (Drag and Drop)
 ```
 <img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 ```
 <img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
+
+---
 
 ### Bilder (url)
 ```
@@ -83,11 +99,15 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 ```
 ![Stamma](https://upload.wikimedia.org/wikipedia/commons/c/c9/Philippe_Stamma_-_Essai_sur_le_jeu_des_echecs.JPG)
 
+---
+
 ### PDF
 ```
 [Inbjudan](https://www.stockholmsschack.se/wp-content/uploads/2025/08/Inbjudan_Kristallens_Oppna_hostblixt_2025.pdf)
 ```
 [Inbjudan](https://www.stockholmsschack.se/wp-content/uploads/2025/08/Inbjudan_Kristallens_Oppna_hostblixt_2025.pdf)
+
+---
 
 ### Citat
 ```
@@ -95,11 +115,15 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 ```
 > Schack handlar inte om liv eller död - schack är betydligt viktigare än så.
 
+---
+
 ### Kod eller schackdrag
 ```
 `e4`
 ```
 `e4`
+
+---
 
 ### Tips
 
