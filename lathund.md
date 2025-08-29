@@ -61,9 +61,9 @@ Markdown 채r ett l채tt s채tt att skriva text som blir snygg p책 webben. Man anv�
 
 ### L채nkar till interna sidor
 ```
-[[]]
+[[Rio]]
 ```
-[[]]
+[[Rio]]
 
 ### L채nkar till externa sidor
 ```
