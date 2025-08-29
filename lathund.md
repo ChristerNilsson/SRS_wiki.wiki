@@ -72,11 +72,10 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 <img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 
 ### PDF
-<a href="https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gunnar_Bergs_Minnesturnering_2024.pdf">A</a>
-[B](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gunnar_Bergs_Minnesturnering_2024.pdf)
-[C](https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/inbjudan.pdf)
-
-
+```
+[Inbjudan](https://www.stockholmsschack.se/wp-content/uploads/2025/08/Inbjudan_Kristallens_Oppna_hostblixt_2025.pdf)
+```
+[Inbjudan](https://www.stockholmsschack.se/wp-content/uploads/2025/08/Inbjudan_Kristallens_Oppna_hostblixt_2025.pdf)
 
 ### Citat
 ```
@@ -92,8 +91,9 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ### Tips
 
-* Använd # rubriker för att strukturera texten.
-* Ha tom rad mellan stycken.
-* Bilder är enklast att lägga in mha drag-and-drop. Går även att lägga in en url.
-* Håll det enkelt – man behöver inte kunna alla finesser.
+* Använd # rubriker för att strukturera texten
+* Ha tom rad mellan stycken
+* Bilder är enklast att lägga in mha drag-and-drop
+* PDF-filer och andra dokument hanteras enklast med att länka till dem på andra servrar
+* Håll det enkelt – man behöver inte kunna alla finesser
 
