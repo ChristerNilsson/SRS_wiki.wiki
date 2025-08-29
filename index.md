@@ -5,7 +5,7 @@
 • [Matrikel](https://www.seniorschackstockholm.se/losen/matrikel_version.htm)
 • [Foton](https://storage.googleapis.com/bildbank2/index.html?query=SeniorSchack)
 
-2025 HT • [Klass M]https://member.schack.se/ShowTournamentServlet?id=16853)
+2025 HT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=16853)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=16854)
 • [Klass 2](https://member.schack.se/ShowTournamentServlet?id=16855)
 • [Klass 3](https://member.schack.se/ShowTournamentServlet?id=16856)
