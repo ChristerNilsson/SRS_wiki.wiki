@@ -16,6 +16,9 @@
 [F](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gostas_minnesturnering_2025.pdf)
 [G](https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/docs/2025/inbjudan.pdf)
 
+[H](https://christernilsson.github.io/SRS_wiki/filer/2025/inbjudan.pdf)
+
+
  
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2)
