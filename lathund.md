@@ -87,17 +87,17 @@ Markdown är ett lätt sätt att skriva text som blir snygg på webben. Man anv�
 
 ### Bilder (Drag and Drop)
 ```
-<img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
+<img width="150" height="262" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 ```
-<img width="291" height="524" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
+<img width="150" height="262" alt="X_stamma" src="https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891" />
 
 ---
 
 ### Bilder (url)
 ```
-![Stamma](https://upload.wikimedia.org/wikipedia/commons/c/c9/Philippe_Stamma_-_Essai_sur_le_jeu_des_echecs.JPG)
+![Stamma](https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891)
 ```
-![Stamma](https://upload.wikimedia.org/wikipedia/commons/c/c9/Philippe_Stamma_-_Essai_sur_le_jeu_des_echecs.JPG)
+![Stamma](https://github.com/user-attachments/assets/eeafcdc5-76a4-43d5-b2e0-4b197b36d891)
 
 ---
 
