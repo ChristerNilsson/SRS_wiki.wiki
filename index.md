@@ -7,6 +7,7 @@
 
 2025 HT 
 [Inbjudan_seniorserien_hösten_2025.pdf](https://github.com/user-attachments/files/22042833/Inbjudan_seniorserien_hosten_2025.pdf)
+[raw](https://raw.githubusercontent.com/ChristerNilsson/SRW_wiki/main/filer/Inbjudan_seniorserien_hosten_2025.pdf)
  
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2)
