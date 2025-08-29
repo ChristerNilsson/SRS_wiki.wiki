@@ -17,6 +17,7 @@
 * [2025-09-11 Seniorschack Stockholm och Stockholms Schackförbund inbjuder till 2025 års Stockholmsmästerskap Veteran 60+](https://www.seniorschackstockholm.se/htmfiler/SrS_Inbjudan_SthMVet60+_HT25.pdf)
 * [2025-11-23 Söndag arrangerar Kristallens SK sin traditionella veterantävling, Göstas Minne. Inbjudan](https://www.seniorschackstockholm.se/htmfiler/Inbjudan_Gostas_minnesturnering_2025.pdf)
 
+[Andra nyheter](https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/)
 
 
 
