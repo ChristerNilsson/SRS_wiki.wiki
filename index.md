@@ -9,8 +9,6 @@
 [Inbjudan_seniorserien_hösten_2025.pdf](https://github.com/user-attachments/files/22042833/Inbjudan_seniorserien_hosten_2025.pdf)
 https://raw.githubusercontent.com/ChristerNilsson/SRS_wiki/main/filer/Inbjudan_seniorserien_hösten_2025.pdf
 
-[📄 Läs inbjudan (PDF)](https://raw.githubusercontent.com/ChristerNilsson/Seniorschack/main/filer/Inbjudan.pdf)
-
 
 https://github.com/ChristerNilsson/SRS_wiki/blob/main/filer/2025/Inbjudan_seniorserien_h%C3%B6sten_2025.pdf
  
