@@ -12,6 +12,7 @@
 • [Klass 2](https://member.schack.se/ShowTournamentServlet?id=16855&listingtype=2)
 • [Klass 3](https://member.schack.se/ShowTournamentServlet?id=16856&listingtype=2)
 • [Klass 4](https://member.schack.se/ShowTournamentServlet?id=16857&listingtype=2)
+• [Veteran](https://s2.chess-results.com/Tnr1247798.aspx?lan=1&SNode=S0)
  
 2025 VT • [Klass M](https://member.schack.se/ShowTournamentServlet?id=15529&listingtype=2)
 • [Klass 1](https://member.schack.se/ShowTournamentServlet?id=15530&listingtype=2)
