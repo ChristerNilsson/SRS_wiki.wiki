@@ -1,6 +1,6 @@
 # Seniorschack Stockholm
 
-[FairPair - Inbjudan - Google Docs.pdf](https://github.com/user-attachments/files/22262149/FairPair.-.Inbjudan.-.Google.Docs.pdf)
+[FairPair - Inbjudan - Google Docs.pdf](https://github.com/ChristerNilsson/SRS_wiki/blob/main/docs/2025/inbjudan.pdf)
 
 [Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)
 • [Program](https://www.seniorschackstockholm.se/htmfiler/program_HT25.htm)
