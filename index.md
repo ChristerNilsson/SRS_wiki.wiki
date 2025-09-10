@@ -1,4 +1,4 @@
-![Logo_SrS_02_b](https://github.com/user-attachments/assets/cc26c2a3-64b4-4d2e-9ac5-4b8b6e49b3a5)
+
 [Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)
 • [Program](https://www.seniorschackstockholm.se/htmfiler/program_HT25.htm)
 • [[Klubben]]
