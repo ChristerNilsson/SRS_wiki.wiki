@@ -1,5 +1,6 @@
+![Logo_SrS_02_b](https://github.com/user-attachments/assets/5331ac39-8530-4849-a61b-b09d30761350)
 
-[Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)
+• [Arkivet](https://www.seniorschackstockholm.se/htmfiler/arkivet.htm)
 • [Program](https://www.seniorschackstockholm.se/htmfiler/program_HT25.htm)
 • [[Klubben]]
 • [[Rating]]
